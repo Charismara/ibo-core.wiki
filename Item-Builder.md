@@ -1,6 +1,10 @@
 # How to create an Item using the ItemBuilder
 There are multiple way of creating an item using the ItemBuilder.
 
+* [The simplest Item](https://github.com/Charismara/ibo-core/wiki/Item-Builder#the-simplest-item)
+* [More complex Items](https://github.com/Charismara/ibo-core/wiki/Item-Builder#more-complex-items)
+* [Items with your own Item Class](https://github.com/Charismara/ibo-core/wiki/Item-Builder#items-with-your-own-item-class)
+
 ## The simplest Item
 Just create a new Builder, insert your Item name and build the Item
 
@@ -50,3 +54,7 @@ Goes from 1 to 64
 Finally we only have to build our Item.
 
         builder.build();
+
+## Items with your own Item Class
+Using this method you can create your own fully customized Item by creating your own Item Class and registering it using the Builder.
+
