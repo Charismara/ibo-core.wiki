@@ -1,4 +1,4 @@
-All Methods are called in the Mod Constructor (the thing with @Mod).
+# All Methods are called in the Mod Constructor (the thing with @Mod).
 
 # How to create an Item using the ItemBuilder
 There are multiple way of creating an item using the ItemBuilder.
