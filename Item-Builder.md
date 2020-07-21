@@ -89,3 +89,5 @@ Go into the textures folder.
 
 Go into the item folder and paste your png file named like item.  
 ![item folder](https://raw.githubusercontent.com/Charismara/ibo-core/master/item_folder.PNG)
+
+On the next startup your Item now should have an texture. YAY!
