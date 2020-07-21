@@ -1,3 +1,4 @@
+# All Methods are called in the Mod Constructor (the thing with @Mod).
 # How to create an ItemGroup using the ItemGroupBuilder
 * [Simplest method](https://github.com/Charismara/ibo-core/wiki/Creative-Tab-Builder#simplest-method)  
 * [ItemGroup with Icon](https://github.com/Charismara/ibo-core/wiki/Creative-Tab-Builder#itemgroup-with-icon)  
