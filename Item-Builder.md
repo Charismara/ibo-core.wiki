@@ -34,7 +34,7 @@ Now we can add all properties we want to the item.
 
 ### Changing the Mod Id  
 
-        builder.withModId("your_mod_id");
+        builder.setModId("your_mod_id");
 
 ### Set the Creative Tab  
 
@@ -58,3 +58,14 @@ Finally we only have to build our Item.
 ## Items with your own Item Class
 Using this method you can create your own fully customized Item by creating your own Item Class and registering it using the Builder.
 
+        ItemBuilder.create("your_item_name")
+                .withItemClass(ExampleItemClass::new)
+                .build();
+
+ExampleItemClass has to extend Item!
+If you use this method, the other item property methods like setCreativeTab, setRarity, setMaxStackSize won't work anymore.
+
+## Applying textures
+To apply a Texture to the Item i would recommend to use the ibo-core resource pack which automatically generate the needed folders and json files to load the texture. You only need to insert the png file into the resourcepacks\ibo-core\assets\{mod_id}\textures folder and load the resource pack in the options.
+
+Go to your Minecraft directory
