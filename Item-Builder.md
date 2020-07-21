@@ -68,4 +68,24 @@ If you use this method, the other item property methods like setCreativeTab, set
 ## Applying textures
 To apply a Texture to the Item i would recommend to use the ibo-core resource pack which automatically generate the needed folders and json files to load the texture. You only need to insert the png file into the resourcepacks\ibo-core\assets\{mod_id}\textures folder and load the resource pack in the options.
 
-Go to your Minecraft directory
+Go to your Minecraft directory  
+![Minecraft directory](https://raw.githubusercontent.com/Charismara/ibo-core/master/Unbenannt.PNG)
+
+Now go into the resourcepacks folder  
+![resourcepacks folder](https://raw.githubusercontent.com/Charismara/ibo-core/master/resourcepackfolder.PNG)
+
+Go into the ibo-core folder  
+![ibo-core resource pack](https://raw.githubusercontent.com/Charismara/ibo-core/master/ibo-core-resourcepack.PNG)
+
+Go into the assets folder  
+![assets folder](https://raw.githubusercontent.com/Charismara/ibo-core/master/assets-folder.PNG)
+
+Now you should see a list of mod ids like in the picture before.  
+Go into the folder with the mod id your item belongs to.  
+![mod-id folder](https://raw.githubusercontent.com/Charismara/ibo-core/master/modId_folder.PNG)
+
+Go into the textures folder.  
+![textures folder](https://raw.githubusercontent.com/Charismara/ibo-core/master/textures_folder.PNG)
+
+Go into the item folder and paste your png file named like item.  
+![item folder](https://raw.githubusercontent.com/Charismara/ibo-core/master/item_folder.PNG)
