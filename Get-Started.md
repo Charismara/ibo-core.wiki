@@ -23,7 +23,7 @@ Add the following line in the "dependencies" section.
 Add the following code to your mods.toml and replace the placeholders **#your_mod_id#** and **#version#** with your mod id and the ibo-core version you are using.
 
 	[[dependencies.#your_mod_id#]]
-	    modId="ibo-core"
+	    modId="ibocore"
 	    mandatory=true
 	    versionRange="[#version#,)"
 	    ordering="NONE"
